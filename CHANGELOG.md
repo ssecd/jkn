@@ -1,5 +1,13 @@
 # @ssecd/jkn
 
+## 0.9.4
+
+### Patch Changes
+
+- 7f1b5ba: Fix async config function being called multiple times under concurrent access.
+- 8eeac0e: Bump tooling dependencies
+- 9889aea: Remove deprecated option in tsconfig
+
 ## 0.9.3
 
 ### Patch Changes
